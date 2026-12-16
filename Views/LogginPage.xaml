@@ -1,0 +1,89 @@
+<ContentPage x:Class="RecuperaciónMAUI.Views.LogginPage"
+             Title="LogginPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             >
+
+    <StackLayout
+        BackgroundColor="#F3F4F6"
+        >
+
+        <StackLayout
+            Orientation="Horizontal"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            >
+            <Border
+                StrokeShape="RoundRectangle 12,12,12,12"
+                StrokeThickness="1"
+                BackgroundColor="White"
+                Stroke="#E5E7EB"
+                Padding="25"
+                WidthRequest="400"
+                HorizontalOptions="Fill"
+                >
+
+                <StackLayout
+                    Orientation="Vertical"
+                    >
+
+                    <Label
+                        Text="Bienvenido"
+                        FontSize="26"
+                        FontAttributes="Bold"
+                        TextColor="#111827"
+                        HorizontalOptions="Center"
+                        Margin="0,0,0,10"
+                        />
+
+                    <Label
+                        Text="Usuario"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        TextColor="#374151"
+                        />
+
+                    <Entry
+                        x:Name="userEntry"
+                        Placeholder="Ingresa tu usuario"
+                        TextColor="#111827"
+                        Text="{Binding Username}"
+                        />
+
+                    <Label
+                        Text="Contraseña"
+                        FontSize="14"
+                        FontAttributes="Bold"
+                        TextColor="#374151"
+                        />
+
+                    <Entry
+                        x:Name="passwordEntry"
+                        Placeholder="********"
+                        TextColor="#111827"
+                        IsPassword="True"
+                        Text="{Binding Password}"
+                        />
+
+                    <Button
+                        x:Name="LoginButton"
+                        BackgroundColor="#2563EB"
+                        Text="Iniciar Sesión"
+                        TextColor="White"
+                        FontSize="15"
+                        FontAttributes="Bold"
+                        CornerRadius="8"
+                        HeightRequest="48"
+                        Margin="0,10,0,0"
+                        Command="{Binding DoPostRequest}"
+                        />
+
+                </StackLayout>
+
+            </Border>
+        </StackLayout>
+
+    </StackLayout>
+    
+    
+</ContentPage>

@@ -1,4 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
+using RecuperaciónMAUI.Services;
+using RecuperaciónMAUI.ViewModels;
 
 namespace RecuperaciónMAUI
 {
@@ -17,6 +19,11 @@ namespace RecuperaciónMAUI
 
 #if DEBUG
     		builder.Logging.AddDebug();
+
+            builder.Services.AddSingleton<HttpClient>();
+            builder.Services.AddHttpClient<IUserService, DummyUserService>();
+
+            builder.Services.AddSingleton<UserViewModel>();
 #endif
 
             return builder.Build();

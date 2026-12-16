@@ -4,11 +4,12 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:RecuperaciónMAUI"
+    xmlns:views="clr-namespace:RecuperaciónMAUI.Views"
     Title="RecuperaciónMAUI">
 
     <ShellContent
         Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+        ContentTemplate="{DataTemplate views:LogginPage}"
+        Route="Login" />
 
 </Shell>
